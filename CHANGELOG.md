@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.18.0](https://github.com/rolehippie/exporters/compare/v2.17.0...v2.18.0) (2026-12-07)
+
+* automated readme update [skip ci] ([838e2ce](https://github.com/rolehippie/exporters/commit/838e2ceaf19806e6aa13ba9484dca0c2cd9ed0f7))
+* automated release update [skip ci] ([21a1278](https://github.com/rolehippie/exporters/commit/21a1278865a4bc16baf0d1eadfcff7fef29b7f26))
+
+### Features
+
+* extend arch detection list to all available values ([d545f34](https://github.com/rolehippie/exporters/commit/d545f3406300aae6918440a70ead193f9ad5741c))
+
+### Dependencies
+
+* **minor:** update dependency prometheus/blackbox_exporter to v0.30.0 ([#120](https://github.com/rolehippie/exporters/issues/120)) ([376b75d](https://github.com/rolehippie/exporters/commit/376b75d4b9ec13f684463c07de5d9fbaca71d14d))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#117](https://github.com/rolehippie/exporters/issues/117)) ([2dbf124](https://github.com/rolehippie/exporters/commit/2dbf12488de3a4bbd5772516918e8be28ba716e1))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#113](https://github.com/rolehippie/exporters/issues/113)) ([0a282bb](https://github.com/rolehippie/exporters/commit/0a282bbcf3a420a5107ef40db33462c2042cd86b))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#114](https://github.com/rolehippie/exporters/issues/114)) ([e24f50f](https://github.com/rolehippie/exporters/commit/e24f50f6303832219d36810f610dc82de993b726))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#115](https://github.com/rolehippie/exporters/issues/115)) ([2dbb0f5](https://github.com/rolehippie/exporters/commit/2dbb0f5ba35c707c981535cce21ee95c6bceaea2))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#119](https://github.com/rolehippie/exporters/issues/119)) ([ed43c7c](https://github.com/rolehippie/exporters/commit/ed43c7c629b7dd4c228e46dd0339a3d440949c23))
+* **mise:** update dependency prek to v0.5.12 ([#116](https://github.com/rolehippie/exporters/issues/116)) ([e83e6a3](https://github.com/rolehippie/exporters/commit/e83e6a3a4810000b68f12b3add353b8981100748))
+* **mise:** update dependency prek to v0.6.0 ([#118](https://github.com/rolehippie/exporters/issues/118)) ([f52d827](https://github.com/rolehippie/exporters/commit/f52d8279e4663f4cb8a169ecdda07a28cf4559a6))
+* **mise:** update dependency prek to v0.6.1 ([#121](https://github.com/rolehippie/exporters/issues/121)) ([621350e](https://github.com/rolehippie/exporters/commit/621350efa6ed49885c59d1709434467c305ce023))
+
 ## [2.17.0](https://github.com/rolehippie/exporters/compare/v2.16.1...v2.17.0) (2026-11-23)
 
 * automated readme update [skip ci] ([c6d2772](https://github.com/rolehippie/exporters/commit/c6d277260de5b4d2566a305424adc4a789c300fa))
